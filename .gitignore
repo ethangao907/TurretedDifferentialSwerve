@@ -1,0 +1,12 @@
+ANIMATION/
+CAD_STLS/Blueprints/
+
+# OS / editor junk
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# KiCad local state
+*.kicad_prl
+*-backups/
+fp-info-cache
