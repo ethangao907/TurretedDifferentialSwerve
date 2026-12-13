@@ -85,7 +85,7 @@ If the modules skip under hard acceleration, fill more of the 8 mounting bearing
 
 Turret assembly instructions are not included because the wiring depends on whether you use the PCB or a breadboard. The turret is fairly simple to put together. It lifts straight off, so you can reach the electronics underneath.
 
-The turret uses one stepper by default. If you add a second turret stepper, you also need a slip ring so the wires can pass through the rotating joint. A 10-wire slip ring costs about $20, and the adapter plate and turret gear are designed to fit one.
+The turret uses one stepper by default. If you add a second turret stepper, you also need a slip ring so the wires can pass through the rotating joint. A 12-wire slip ring costs about $20, and the adapter plate and turret gear are designed to fit one.
 
 The turret bearing can be 3D printed, and the file is included. You can also buy an equivalent bearing with a 100mm inner diameter and 125mm outer diameter for about $20. This is optional.
 
@@ -118,7 +118,9 @@ The forks are topology optimized for looks only. A plain bracket would work just
 
 ### Mechanical
 
-The gearbox is mounted sideways. Two printed shells bolt onto it and adapt it to the forks. A sector gear and a simple drive gear on a stepper set the elevation. Use the stepper D-shaft jig (`USEFUL/StepperShaftClearanceJig.stl`) to get the shaft fit right before printing the drive gear.
+The gearbox is mounted sideways. Two printed shells bolt onto it and adapt it to the forks. A sector gear and a simple drive gear on a stepper set the elevation.
+
+To get the gearbox out of the blaster, you have to desolder a bunch of stuff from it. Keep the small PCB with the male JST header that the battery plugs into. It is useful for connecting the cells on the turret. Use the stepper D-shaft jig (`USEFUL/StepperShaftClearanceJig.stl`) to get the shaft fit right before printing the drive gear.
 
 The magazine that comes with the blaster does not work here. It is gravity fed: gravity drops the balls onto a screw that pushes them up, so it only works right side up, and on this turret the magazine is mounted on the side. You need a powered, spring-loaded magazine like the one linked above. It fits the socket on the gun shell. You might need to wrap some tape around the top for a better fit.
 
